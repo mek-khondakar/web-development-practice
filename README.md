@@ -2,6 +2,14 @@
 
 Early HTML and CSS learning exercises, organized with a simple entry page.
 
+**[Open live demo](https://mek-khondakar.github.io/web-development-practice/)**
+
+## Desktop preview
+
+![Desktop screenshot of the live practice project](docs/desktop-preview.jpg)
+
+*Captured from the live site in a desktop browser.*
+
 ## Features and learning outcomes
 - HTML document structure and headings
 - Images, form inputs and inline/internal CSS
